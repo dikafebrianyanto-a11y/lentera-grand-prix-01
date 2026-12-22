@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Lentera Grand Prix — Balapan Kart</title>
+<meta name="description" content="Pseudo-3D kart racer: season 6 sirkuit, 7 rival AI, drift boost, item comeback, upgrade garasi.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="960" height="540" aria-label="Lentera Grand Prix"></canvas>
+
+  <!-- Tombol sentuh besar untuk HP: kiri/kanan/drift di kiri, gas/rem/item di kanan -->
+  <div id="touch-controls" aria-hidden="true">
+    <div class="touch-cluster left">
+      <button type="button" data-action="left" aria-label="Belok kiri">◀</button>
+      <button type="button" data-action="right" aria-label="Belok kanan">▶</button>
+      <button type="button" data-action="drift" class="small" aria-label="Drift">DRIFT</button>
+    </div>
+    <div class="touch-cluster right">
+      <button type="button" data-action="item" class="small item" aria-label="Pakai item">ITEM</button>
+      <button type="button" data-action="down" aria-label="Rem">▼</button>
+      <button type="button" data-action="up" class="gas" aria-label="Gas">▲ GAS</button>
+    </div>
+  </div>
+
+  <p id="hint">Panah/WASD gas &amp; belok • Shift drift • Spasi pakai item • P pause • M mute</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
